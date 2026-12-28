@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_corner">12dp</dimen>
+    <dimen name="indicator_height">6dp</dimen>
+    <dimen name="indicator_active_width">32dp</dimen>
+    <dimen name="indicator_inactive_width">14dp</dimen>
+    <dimen name="indicator_spacing">6dp</dimen>
+
+    <!-- Лаба 5: фотографии автомобиля -->
+    <dimen name="car_photo_big">232dp</dimen>
+    <dimen name="car_photo_small">124dp</dimen>
+</resources>

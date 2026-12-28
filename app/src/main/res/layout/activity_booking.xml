@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/view_toolbar" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/screen_padding"
+                    android:paddingBottom="16dp">
+
+                    <!-- Автомобиль -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/carImage"
+                            android:layout_width="110dp"
+                            android:layout_height="70dp"
+                            android:background="@drawable/bg_car_image"
+                            android:contentDescription="@string/cd_car_image"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/modelText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/brandText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.DriveNext.Body" />
+
+                            <TextView
+                                android:id="@+id/pricePerDayText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:textColor="@color/primary"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Даты -->
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/booking_dates" />
+
+                    <LinearLayout
+                        android:id="@+id/datesBlock"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_search"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:orientation="horizontal"
+                        android:padding="14dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/booking_start"
+                                android:textAppearance="@style/TextAppearance.DriveNext.Body"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/startDateText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:textColor="@color/text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/booking_end"
+                                android:textAppearance="@style/TextAppearance.DriveNext.Body"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/endDateText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:textColor="@color/text_primary"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:layout_gravity="center_vertical"
+                            android:contentDescription="@string/cd_calendar"
+                            android:src="@drawable/ic_calendar_small"
+                            app:tint="@color/primary" />
+                    </LinearLayout>
+
+                    <!-- Адрес -->
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/details_address" />
+
+                    <TextView
+                        android:id="@+id/addressText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        app:drawableStartCompat="@drawable/ic_location"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <!-- Стоимость -->
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/booking_price_title" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            android:id="@+id/rentLabel"
+                            style="@style/DriveNext.InfoLabel" />
+
+                        <TextView
+                            android:id="@+id/rentText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_insurance" />
+
+                        <TextView
+                            android:id="@+id/insuranceText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@color/stroke" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_total"
+                            android:textColor="@color/text_primary"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/totalText"
+                            style="@style/DriveNext.InfoValue"
+                            android:textColor="@color/primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_deposit" />
+
+                        <TextView
+                            android:id="@+id/depositText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/primary" />
+
+            <include
+                android:id="@+id/errorView"
+                layout="@layout/view_error" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/continueButton"
+            style="@style/Widget.DriveNext.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/screen_padding"
+            android:enabled="false"
+            android:text="@string/booking_continue" />
+    </LinearLayout>
+
+    <include
+        android:id="@+id/loading"
+        layout="@layout/view_loading" />
+</FrameLayout>

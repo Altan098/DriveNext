@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/view_toolbar" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/screen_padding"
+                android:paddingBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/carImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_car_image"
+                    android:contentDescription="@string/cd_car_image"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/modelText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:textAppearance="@style/TextAppearance.DriveNext.Title" />
+
+                <TextView
+                    android:id="@+id/brandText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextAppearance.DriveNext.Body" />
+
+                <TextView
+                    style="@style/DriveNext.SectionTitle"
+                    android:text="@string/details_specs" />
+
+                <LinearLayout style="@style/DriveNext.InfoRow">
+
+                    <TextView
+                        style="@style/DriveNext.InfoLabel"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/details_transmission"
+                        app:drawableStartCompat="@drawable/ic_gearbox"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <TextView
+                        android:id="@+id/transmissionText"
+                        style="@style/DriveNext.InfoValue" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/DriveNext.InfoRow">
+
+                    <TextView
+                        style="@style/DriveNext.InfoLabel"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/details_fuel"
+                        app:drawableStartCompat="@drawable/ic_fuel"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <TextView
+                        android:id="@+id/fuelText"
+                        style="@style/DriveNext.InfoValue" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/DriveNext.InfoRow">
+
+                    <TextView
+                        style="@style/DriveNext.InfoLabel"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/details_seats"
+                        app:drawableStartCompat="@drawable/ic_seat"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <TextView
+                        android:id="@+id/seatsText"
+                        style="@style/DriveNext.InfoValue" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/DriveNext.SectionTitle"
+                    android:text="@string/details_address" />
+
+                <TextView
+                    android:id="@+id/addressText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:drawablePadding="8dp"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    app:drawableStartCompat="@drawable/ic_location"
+                    app:drawableTint="@color/text_secondary" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/primary" />
+
+        <include
+            android:id="@+id/errorView"
+            layout="@layout/view_error" />
+    </FrameLayout>
+
+    <!-- Низ экрана: цена и кнопка «Забронировать» -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/screen_padding"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/details_price_label"
+                android:textAppearance="@style/TextAppearance.DriveNext.Body"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/priceText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/bookButton"
+            style="@style/Widget.DriveNext.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="28dp"
+            android:text="@string/car_book" />
+    </LinearLayout>
+</LinearLayout>

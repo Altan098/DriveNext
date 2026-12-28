@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/toolbar"
+            layout="@layout/view_toolbar" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/screen_padding"
+                    android:paddingBottom="16dp">
+
+                    <TextView
+                        android:id="@+id/numberText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textAppearance="@style/TextAppearance.DriveNext.Title"
+                        android:textSize="18sp" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_status" />
+
+                        <TextView
+                            android:id="@+id/statusText"
+                            style="@style/DriveNext.InfoValue"
+                            android:textColor="@color/status_ok"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Автомобиль -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/carImage"
+                            android:layout_width="110dp"
+                            android:layout_height="70dp"
+                            android:background="@drawable/bg_car_image"
+                            android:contentDescription="@string/cd_car_image"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/modelText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_primary"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/brandText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.DriveNext.Body" />
+
+                            <TextView
+                                android:id="@+id/pricePerDayText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:textColor="@color/primary"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/details_address" />
+
+                    <TextView
+                        android:id="@+id/addressText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        app:drawableStartCompat="@drawable/ic_location"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/booking_period" />
+
+                    <TextView
+                        android:id="@+id/periodText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:gravity="center_vertical"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        app:drawableStartCompat="@drawable/ic_calendar_small"
+                        app:drawableTint="@color/text_secondary" />
+
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/booking_driver" />
+
+                    <TextView
+                        android:id="@+id/driverText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_license" />
+
+                        <TextView
+                            android:id="@+id/licenseText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/DriveNext.SectionTitle"
+                        android:text="@string/booking_price_title" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            android:id="@+id/rentLabel"
+                            style="@style/DriveNext.InfoLabel" />
+
+                        <TextView
+                            android:id="@+id/rentText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_insurance" />
+
+                        <TextView
+                            android:id="@+id/insuranceText"
+                            style="@style/DriveNext.InfoValue" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@color/stroke" />
+
+                    <LinearLayout style="@style/DriveNext.InfoRow">
+
+                        <TextView
+                            style="@style/DriveNext.InfoLabel"
+                            android:text="@string/booking_total"
+                            android:textColor="@color/text_primary"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/totalText"
+                            style="@style/DriveNext.InfoValue"
+                            android:textColor="@color/primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/primary" />
+
+            <include
+                android:id="@+id/errorView"
+                layout="@layout/view_error" />
+        </FrameLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancelButton"
+            style="@style/Widget.DriveNext.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/screen_padding"
+            android:text="@string/booking_cancel"
+            android:textColor="@color/error"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <include
+        android:id="@+id/loading"
+        layout="@layout/view_loading" />
+</FrameLayout>

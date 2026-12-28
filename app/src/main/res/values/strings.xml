@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveNext</string>
+    <string name="splash_slogan">Поможем найти твою следующую поездку</string>
+
+    <string name="no_connection_title">Нет подключения\nк интернету</string>
+    <string name="no_connection_title_single_line">Нет подключения к интернету</string>
+    <string name="no_connection_subtitle">Проверьте подключение и повторите попытку</string>
+    <string name="no_connection_retry">Повторить попытку</string>
+
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_go">Поехали</string>
+    <string name="onboarding_title_1">Аренда автомобилей</string>
+    <string name="onboarding_desc_1">Открой для себя удобный и доступный способ передвижения</string>
+    <string name="onboarding_title_2">Безопасно и удобно</string>
+    <string name="onboarding_desc_2">Арендуй автомобиль и наслаждайся его удобством</string>
+    <string name="onboarding_title_3">Лучшие предложения</string>
+    <string name="onboarding_desc_3">Выбирай понравившееся среди сотен доступных автомобилей</string>
+
+    <string name="error_title">Ошибка</string>
+    <string name="info_title">Информация</string>
+    <string name="placeholder_login">Экран входа / регистрации\n(следующая лабораторная работа)</string>
+    <string name="placeholder_main">Главный экран\n(следующие лабораторные работы)</string>
+    <string name="cd_illustration">Иллюстрация</string>
+    <string name="cd_no_connection">Нет соединения</string>
+
+    <!-- Алиасы для layout-файлов (лаба 1) -->
+    <string name="slogan">Поможем найти твою следующую поездку</string>
+    <string name="no_internet_title">Нет подключения\nк интернету</string>
+    <string name="no_internet_subtitle">Проверьте подключение и повторите попытку</string>
+    <string name="retry">Повторить попытку</string>
+    <string name="skip">Пропустить</string>
+    <string name="next">Далее</string>
+    <string name="lets_go">Поехали</string>
+    <string name="auth_stub">Экран входа (заглушка)</string>
+    <string name="main_stub">Главный экран (заглушка)</string>
+
+    <!-- Строки для экранов входа/регистрации (лаба 2) -->
+    <string name="auth_login">Войти</string>
+    <string name="auth_register">Зарегистрироваться</string>
+    <string name="login_title">Войдите в аккаунт</string>
+    <string name="login_subtitle">Пожалуйста, введите свои данные</string>
+    <string name="label_email">Электронная почта</string>
+    <string name="hint_email">Введите электронную почту</string>
+    <string name="label_password">Пароль</string>
+    <string name="hint_password">Введите пароль</string>
+    <string name="login_forgot_password">Забыли пароль?</string>
+    <string name="login_google">Войти через Google</string>
+    <string name="logout">Выйти из профиля</string>
+    <string name="cd_back">Назад</string>
+    <string name="register_title">Создать аккаунт</string>
+    <string name="success_header">Пользуйтесь с удовольствием</string>
+    <string name="success_title">Поздравляем</string>
+    <string name="success_text">Вы успешно зарегистрировались. Обработка ваших персональных данных займет около двух часов. Спасибо за ожидание.</string>
+
+    <!-- Регистрация шаг 1 -->
+    <string name="label_new_password">Придумайте пароль</string>
+    <string name="label_repeat_password">Повторите пароль</string>
+    <string name="register_terms">Я согласен с условиями обслуживания и политикой конфиденциальности</string>
+    <string name="error_terms">Необходимо согласиться с условиями обслуживания и политикой конфиденциальности.</string>
+
+    <!-- Регистрация шаг 2 -->
+    <string name="label_last_name">Фамилия</string>
+    <string name="hint_last_name">Введите фамилию</string>
+    <string name="label_first_name">Имя</string>
+    <string name="hint_first_name">Введите имя</string>
+    <string name="label_middle_name">Отчество</string>
+    <string name="hint_middle_name">Введите отчество</string>
+    <string name="label_birth_date">Дата рождения</string>
+    <string name="cd_calendar">Календарь</string>
+    <string name="hint_date">ДД/ММ/ГГГГ</string>
+    <string name="label_gender">Пол</string>
+    <string name="gender_male">Мужской</string>
+    <string name="gender_female">Женский</string>
+    <string name="error_required">Пожалуйста, заполните все обязательные поля.</string>
+
+    <!-- Регистрация шаг 3 -->
+    <string name="cd_avatar">Аватар</string>
+    <string name="register_photo_hint">Добавление фотографии поможет владельцам и арендаторам узнать друг друга, когда они будут забирать машину</string>
+    <string name="label_license_number">Номер водительского удостоверения</string>
+    <string name="hint_license_number">0000000000</string>
+    <string name="label_issue_date">Дата выдачи</string>
+    <string name="label_license_photo">Загрузите фото водительского удостоверения</string>
+    <string name="label_passport_photo">Загрузите фото паспорта</string>
+    <string name="cd_upload">Загрузить фото</string>
+    <string name="upload_photo">Загрузить фото</string>
+
+    <!-- Строки ошибок (добавлены для компиляции) -->
+    <string name="error_email">Введите корректный адрес электронной почты.</string>
+    <string name="error_password_short">Пароль должен содержать минимум 8 символов.</string>
+    <string name="error_passwords_mismatch">Пароли не совпадают.</string>
+    <string name="error_birth_date">Введите корректную дату рождения.</string>
+    <string name="error_license_number">Номер водительского удостоверения должен содержать 10 символов.</string>
+    <string name="error_issue_date">Введите корректную дату выдачи.</string>
+    <string name="error_photos">Пожалуйста, загрузите все необходимые фото.</string>
+
+    <!-- Добавлено для исправления ошибки в LoginActivity.kt -->
+    <string name="login_reset_sent">Письмо для сброса пароля отправлено на вашу почту.</string>
+    <string name="login_error_google">Не удалось войти через Google. Попробуйте позже.</string>
+    <string name="login_error_generic">Произошла ошибка. Попробуйте снова.</string>
+
+    <!-- Добавлено для исправления ошибки в RegistrationStep2Fragment.kt -->
+    <string name="date_picker_birth">Дата рождения</string>
+    <string name="date_picker_issue">Дата выдачи</string>
+    <!-- Добавлено для исправления ошибки в RegistrationStep3Fragment.kt -->
+    <string name="photo_source_title">Выберите источник фото</string>
+    <string name="photo_source_gallery">Галерея</string>
+    <string name="photo_source_camera">Камера</string>
+    <string name="camera_unavailable">Камера недоступна на этом устройстве</string>
+    <string name="photo_uploaded">Фото успешно загружено</string>
+    <!-- Добавлено для исправления ошибки в RegistrationViewModel.kt -->
+    <string name="error_fill_required">Пожалуйста, заполните все обязательные поля.</string>
+
+    <!-- Лаба 3: нижнее меню -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_bookmarks">Избранное</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Лаба 3: Главная и поиск -->
+    <string name="search_hint">Введите марку или модель</string>
+    <string name="home_title">Давайте найдём автомобиль</string>
+    <string name="search_results_title">Результаты поиска</string>
+    <string name="search_empty">По вашему запросу ничего не найдено</string>
+    <string name="error_search">Не удалось выполнить поиск. Попробуйте снова.</string>
+    <string name="error_load">Не удалось загрузить данные. Попробуйте снова.</string>
+    <string name="car_price">%1$d ₽</string>
+    <string name="car_price_suffix">в день</string>
+    <string name="car_book">Забронировать</string>
+    <string name="car_details">Детали</string>
+    <string name="cd_car_image">Фото автомобиля</string>
+
+    <!-- Лаба 3: Настройки и Профиль -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_bookings">Мои бронирования</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_add_car">Подключить свой автомобиль</string>
+    <string name="settings_help">Помощь</string>
+    <string name="settings_invite">Пригласи друга</string>
+    <string name="settings_in_progress">Раздел в разработке</string>
+    <string name="invite_text">Арендуй машину в приложении DriveNext!</string>
+    <string name="profile_title">Профиль</string>
+    <string name="profile_joined">Присоединился %1$s</string>
+    <string name="profile_avatar_saved">Фото профиля обновлено</string>
+
+    <!-- Заглушки для экранов из следующих лаб -->
+    <string name="stub_booking">Оформление аренды
+(следующая лабораторная)</string>
+    <string name="stub_details">Детали автомобиля
+(следующая лабораторная)</string>
+    <string name="stub_bookings">Мои бронирования
+(следующая лабораторная)</string>
+    <string name="stub_bookmarks">Избранное
+(следующая лабораторная)</string>
+
+    <!-- Лаба 4: Детали -->
+    <string name="details_title">Детали</string>
+    <string name="details_specs">Характеристики</string>
+    <string name="details_transmission">Коробка передач</string>
+    <string name="details_fuel">Топливо</string>
+    <string name="details_seats">Мест</string>
+    <string name="details_address">Местоположение</string>
+    <string name="details_price_label">Стоимость аренды</string>
+    <string name="cd_favorite">Избранное</string>
+    <string name="favorite_added">Добавлено в избранное</string>
+    <string name="favorite_removed">Удалено из избранного</string>
+    <string name="error_favorite">Не удалось добавить в избранное. Попробуйте снова.</string>
+
+    <!-- Лаба 4: Оформление аренды -->
+    <string name="booking_title">Оформление аренды</string>
+    <string name="booking_dates">Даты аренды</string>
+    <string name="booking_start">Начало</string>
+    <string name="booking_end">Окончание</string>
+    <string name="booking_pick_dates">Выберите даты аренды</string>
+    <string name="booking_price_title">Стоимость</string>
+    <string name="booking_rent">Аренда (%1$d сут.)</string>
+    <string name="booking_insurance">Страховка</string>
+    <string name="booking_total">Итого</string>
+    <string name="booking_deposit">Возвращаемый депозит</string>
+    <string name="booking_continue">Продолжить</string>
+    <string name="money">%1$s ₽</string>
+    <string name="price_per_day">%1$s ₽ / день</string>
+
+    <!-- Лаба 4: Удачной поездки -->
+    <string name="trip_title">Удачной поездки!</string>
+    <string name="trip_text">Бронирование успешно создано. Детали можно посмотреть в разделе «Мои бронирования».</string>
+    <string name="trip_to_bookings">Перейти к своим бронированиям</string>
+    <string name="trip_home">Домой</string>
+
+    <!-- Лаба 4: Мои бронирования -->
+    <string name="bookings_title">Мои бронирования</string>
+    <string name="bookings_active">Активные</string>
+    <string name="bookings_completed">Завершённые</string>
+    <string name="bookings_empty">У вас пока нет бронирований</string>
+    <string name="booking_starts">Начало: %1$s, %2$s</string>
+    <string name="booking_finished">Завершено: %1$s</string>
+
+    <!-- Лаба 4: Детали бронирования -->
+    <string name="booking_details_title">Бронирование</string>
+    <string name="booking_number">Бронирование № %1$s</string>
+    <string name="booking_status">Статус</string>
+    <string name="booking_period">Период аренды</string>
+    <string name="booking_driver">Водитель</string>
+    <string name="booking_license">Водительское удостоверение</string>
+    <string name="booking_cancel">Отменить бронирование</string>
+    <string name="booking_cancel_confirm">Отменить это бронирование?</string>
+    <string name="booking_cancelled">Бронирование отменено</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <!-- Лаба 4: Избранное -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Здесь появятся автомобили, которые вы добавите в избранное</string>
+
+    <!-- Лаба 5: Стать арендодателем -->
+    <string name="landlord_title">Стать арендодателем</string>
+    <string name="landlord_intro">Узнайте, что включает в себя становление арендодателем в приложении. Присоединяйтесь к тысячам владельцев, зарабатывающих в приложении.</string>
+    <string name="landlord_how_title">Как это работает</string>
+    <string name="landlord_how_text">Размещение бесплатное, вы можете устанавливать свои цены, доступность и правила. Получение и возврат автомобиля просты, а оплата производится быстро после каждой поездки.</string>
+    <string name="landlord_insurance_title">Политика страхования</string>
+    <string name="landlord_insurance_text">Доступны различные уровни защиты автомобиля на случай непредвиденных ситуаций.</string>
+    <string name="landlord_support_title">Мы поддержим вас</string>
+    <string name="landlord_support_text">От проверки арендаторов до поддержки клиентов – вы всегда можете делиться своим автомобилем с уверенностью.</string>
+    <string name="landlord_start">Начать</string>
+
+    <!-- Лаба 5: Добавление автомобиля -->
+    <string name="add_car_title">Добавление автомобиля</string>
+    <string name="add_car_address_label">Где расположен ваш автомобиль?</string>
+    <string name="add_car_address_hint">Введите адрес</string>
+    <string name="add_car_year_label">Год выпуска</string>
+    <string name="add_car_year_hint">Год</string>
+    <string name="add_car_brand_label">Марка автомобиля</string>
+    <string name="add_car_brand_hint">Марка</string>
+    <string name="add_car_model">Модель</string>
+    <string name="add_car_transmission">Трансмиссия</string>
+    <string name="add_car_mileage">Пробег</string>
+    <string name="add_car_description_label">Добавьте описание</string>
+    <string name="add_car_description_hint">Пожалуйста, добавьте дополнительную информацию о вашем автомобиле, которая может быть интересна арендатору. Например, о внутреннем оформлении, мощности и других особенностях вашего автомобиля.</string>
+    <string name="add_car_send">Отправить</string>
+    <string name="error_car_year">Введите корректный год выпуска.</string>
+
+    <!-- Варианты для Spinner -->
+    <string-array name="transmissions">
+        <item>Автоматическая</item>
+        <item>Механическая</item>
+        <item>Роботизированная</item>
+        <item>Вариатор</item>
+    </string-array>
+
+    <!-- Лаба 5: Добавление фотографий -->
+    <string name="car_photos_title">Добавление фотографий</string>
+    <string name="car_photos_add">Добавить фото (%1$d из %2$d)</string>
+    <string name="car_photos_files">Файлы</string>
+    <string name="car_photos_limit">Можно добавить не больше %1$d фотографий</string>
+    <string name="car_photos_one_more">Фото добавлено (%1$d из %2$d). Сделать ещё одно?</string>
+    <string name="car_photos_delete">Удалить эту фотографию?</string>
+
+    <!-- Лаба 5: Автомобиль добавлен -->
+    <string name="car_added_title">Ваш автомобиль добавлен</string>
+    <string name="car_added_text">Поздравляем! Ваш автомобиль одобрен</string>
+    <string name="car_added_home">На главную</string>
+</resources>

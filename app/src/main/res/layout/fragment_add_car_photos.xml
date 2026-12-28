@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:clipToPadding="false"
+    android:paddingHorizontal="@dimen/screen_padding"
+    android:paddingBottom="24dp">
+
+    <!-- У ячеек отступ 4dp, поэтому список на 4dp шире кнопки -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/photosList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="-4dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="-4dp"
+        android:layout_weight="1" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/nextButton"
+        style="@style/Widget.DriveNext.Button"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="8dp"
+        android:enabled="false"
+        android:text="@string/next" />
+</LinearLayout>

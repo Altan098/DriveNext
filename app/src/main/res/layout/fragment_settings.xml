@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_padding"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/settings_title"
+            android:textAppearance="@style/TextAppearance.DriveNext.Title"
+            android:textSize="18sp" />
+
+        <!-- Профиль пользователя: по нажатию открывается экран «Профиль» -->
+        <LinearLayout
+            android:id="@+id/profileBlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingVertical="8dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/avatarImage"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_avatar"
+                android:contentDescription="@string/cd_avatar"
+                android:padding="6dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_person"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.DriveNext.Circle" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/nameText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/emailText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/profileProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/primary"
+                app:indicatorSize="24dp" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/text_secondary" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="16dp"
+            android:background="@color/stroke" />
+
+        <!-- Меню настроек -->
+        <TextView
+            android:id="@+id/itemBookings"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_bookmark"
+            android:text="@string/settings_bookings" />
+
+        <TextView
+            android:id="@+id/itemTheme"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_palette"
+            android:text="@string/settings_theme" />
+
+        <TextView
+            android:id="@+id/itemNotifications"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_notifications"
+            android:text="@string/settings_notifications" />
+
+        <TextView
+            android:id="@+id/itemAddCar"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_car"
+            android:text="@string/settings_add_car" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="8dp"
+            android:background="@color/stroke" />
+
+        <TextView
+            android:id="@+id/itemHelp"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_help"
+            android:text="@string/settings_help" />
+
+        <TextView
+            android:id="@+id/itemInvite"
+            style="@style/DriveNext.SettingsItem"
+            android:drawableStart="@drawable/ic_person_add"
+            android:text="@string/settings_invite" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

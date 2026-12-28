@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Главный экран: сверху контейнер для фрагментов, снизу нижнее меню из трёх вкладок -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke" />
+
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tabHome"
+            style="@style/DriveNext.BottomTab">
+
+            <ImageView
+                android:id="@+id/tabHomeIcon"
+                style="@style/DriveNext.BottomTab.Icon"
+                android:contentDescription="@string/tab_home"
+                android:src="@drawable/ic_home"
+                app:tint="@color/nav_inactive" />
+
+            <TextView
+                android:id="@+id/tabHomeText"
+                style="@style/DriveNext.BottomTab.Text"
+                android:text="@string/tab_home" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabBookmarks"
+            style="@style/DriveNext.BottomTab">
+
+            <ImageView
+                android:id="@+id/tabBookmarksIcon"
+                style="@style/DriveNext.BottomTab.Icon"
+                android:contentDescription="@string/tab_bookmarks"
+                android:src="@drawable/ic_bookmark"
+                app:tint="@color/nav_inactive" />
+
+            <TextView
+                android:id="@+id/tabBookmarksText"
+                style="@style/DriveNext.BottomTab.Text"
+                android:text="@string/tab_bookmarks" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabSettings"
+            style="@style/DriveNext.BottomTab">
+
+            <ImageView
+                android:id="@+id/tabSettingsIcon"
+                style="@style/DriveNext.BottomTab.Icon"
+                android:contentDescription="@string/tab_settings"
+                android:src="@drawable/ic_settings"
+                app:tint="@color/nav_inactive" />
+
+            <TextView
+                android:id="@+id/tabSettingsText"
+                style="@style/DriveNext.BottomTab.Text"
+                android:text="@string/tab_settings" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

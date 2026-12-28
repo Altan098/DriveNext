@@ -1,0 +1,20 @@
+package ru.mtuci.drivenext.presentation.onboarding
+
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+import ru.mtuci.drivenext.R
+
+/** Данные одного слайда онбординга. */
+data class OnboardingPage(
+    @DrawableRes val imageRes: Int,
+    @StringRes val titleRes: Int,
+    @StringRes val descriptionRes: Int
+)
+
+object OnboardingPages {
+    val all = listOf(
+        OnboardingPage(R.drawable.onboarding_1, R.string.onboarding_title_1, R.string.onboarding_desc_1),
+        OnboardingPage(R.drawable.onboarding_2, R.string.onboarding_title_2, R.string.onboarding_desc_2),
+        OnboardingPage(R.drawable.onboarding_3, R.string.onboarding_title_3, R.string.onboarding_desc_3)
+    )
+}
